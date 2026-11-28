@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://0xdado.net/brand/factory/workspace-logo-dark-320x132.png#gh-dark-mode-only" alt="0xD4D0 Factory" width="320">
-  <img src="https://0xdado.net/brand/factory/workspace-logo-320x132.png#gh-light-mode-only" alt="0xD4D0 Factory" width="320">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://0xdado.net/brand/factory/workspace-logo-dark-320x132.png">
+    <img src="https://0xdado.net/brand/factory/workspace-logo-320x132.png" alt="0xD4D0 Factory" width="320">
+  </picture>
 </p>
 
 <h3 align="center">Pay for results, not seats.</h3>
